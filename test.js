@@ -13,7 +13,10 @@ const user = {
   ssn: "489-36-8350",
 }
 
+// prints user name, age, and city
 console.log(formatUser(user))
+
+// splits password and ssn to display only non-sensitive data
 console.log(splitProps(user))
 
 const defaults = {
@@ -24,7 +27,8 @@ const defaults = {
 }
 const overrides = { color: "green", isClicked: true }
 
+// merges defaults and overrides, where overrides values win over defaults
 console.log(mergeSettings(defaults, overrides))
-console.log(
-  `Defaults has ${sumAll(defaults)} properties, while Overrides has ${sumAll(overrides)} properties`,
-)
+
+// gets the total sum of the numbers
+console.log(sumAll(5, 6, 7, 8))
