@@ -3,13 +3,11 @@ export default function formatUser({ name, age, city }) {
 }
 
 function mergeSettings(defaults, overrides) {
-  const merge = { ...defaults, ...overrides }
-
-  return merge
+  return { ...defaults, ...overrides }
 }
 
 function sumAll(...nums) {
-  return Object.keys(nums[0]).length
+  return nums.reduce((a, b) => a + b, 0)
 }
 
 function splitProps({ password, ssn, ...publicProfile }) {
